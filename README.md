@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/38DebuggingCode` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppDebuggingCode`](https://github.com/YuZhangWang/CppDebuggingCode) |
-| 配套博客 | [Debugging Code](https://yuzhang.wang/project-cpp-debugging-code/) |
+| 配套博客 | [Debugging Code](https://yuzhang.wang/190-cpp-debugging-code/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ private:
 
 ## 相关文章
 
-- 博客文章：[Debugging Code](https://yuzhang.wang/project-cpp-debugging-code/)
+- 博客文章：[Debugging Code](https://yuzhang.wang/190-cpp-debugging-code/)
 - GitHub 仓库：[CppDebuggingCode](https://github.com/YuZhangWang/CppDebuggingCode)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
